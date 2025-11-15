@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="weather.css">
+</head>
+<body>
+    
+    <div class="weather">
+      <div class="search">
+        <input class="cityname" type="text" placeholder="Enter city name" spellcheck="false">
+        <button><img src ="images/search.png"></button> 
+      </div>
+      <div class="error">
+        <p> Invalid Country Name ! ... please select valid name </p>
+      </div>
+      <div class="part">
+      <div class="weather_i">
+        <img src ="images/cloudy.png" class="weatherIcon">
+        <h2 class="cel">22℃</h2> 
+        <h2 class="city">Bangladesh</h2>
+      </div>
+     
+       <div class="weather_details">
+        <div class ="column">
+          <img src="images/wind.png">
+          <div class="col"> 
+            <h3 class="wave">Wind</h3>
+            <h3 class="speed">10km/h</h3>
+          </div>
+       </div>
+        <div class ="column">
+          <img src="images/humidity.png">
+          <div class="col"> 
+            <h3>Humidity</h3>
+            <h3 class="percentage">78%</h3>
+          </div>  
+        </div>
+       </div> 
+      </div>
+ 
+       </div>
+  <script src ="weather.js"> </script>
+</body>
+</html>
